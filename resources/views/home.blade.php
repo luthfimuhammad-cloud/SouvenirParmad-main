@@ -3,6 +3,21 @@
 @section('title', 'Beranda')
 
 @section('content')
+{{-- Banner Cuaca (Open-Meteo API) --}}
+@if (!is_null($suhu))
+    <div class="container pt-4">
+        <div class="alert alert-info border-0 shadow-sm rounded-4 d-flex flex-wrap align-items-center justify-content-between gap-2 mb-0">
+            <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-cloud-sun-fill fs-5 text-primary"></i>
+                <span>Cuaca Jakarta saat ini: <strong>{{ $suhu }} °C</strong></span>
+            </div>
+            <a href="{{ route('orders.create') }}" class="btn btn-primary btn-sm rounded-3 fw-semibold">
+                <i class="bi bi-bag-plus me-1"></i>Pesan Souvenir
+            </a>
+        </div>
+    </div>
+@endif
+
 {{-- Hero --}}
 <section class="hero py-5">
     <div class="container py-4 py-lg-5 position-relative" style="z-index:1">
@@ -13,7 +28,7 @@
                 <p class="lead mb-4">Jaket, tumbler, tote bag, dan perlengkapan belajar. Dirancang sederhana, nyaman dipakai, dan siap menemani harimu.</p>
                 <div class="d-flex flex-wrap gap-2">
                     <a href="{{ route('shop.index') }}" class="btn btn-light btn-lg rounded-3 fw-semibold">Lihat produk <i class="bi bi-arrow-right ms-1"></i></a>
-                    <a href="{{ route('styleguide') }}" class="btn btn-outline-light btn-lg rounded-3 fw-semibold">Panduan desain</a>
+                    <a href="{{ route('orders.create') }}" class="btn btn-outline-light btn-lg rounded-3 fw-semibold">Pesan sekarang</a>
                 </div>
             </div>
             <div class="col-lg-5">
