@@ -1,0 +1,139 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Souvenir Paramadina API",
+    "collectionId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+    "dateExported": "2026-12-18T13:49:16.338Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "3ad6f8ed-2e4f-4203-a618-d28cff137a8a",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "GET List Products",
+            "url": "http://localhost:8000/api/products",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-18T13:23:43.395Z",
+            "modified": "2026-12-18T13:23:43.395Z",
+            "headers": []
+        },
+        {
+            "_id": "16b13526-c5f3-4e6b-a3d8-678612d53b22",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "GET Search Product",
+            "url": "http://localhost:8000/api/products?search=Kaos",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-12-18T13:28:34.810Z",
+            "modified": "2026-12-18T13:28:34.810Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "params": [
+                {
+                    "name": "search",
+                    "value": "Kaos",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "5aea2e4b-62a0-488f-9452-86f8a3ee3724",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "GET Detail Product",
+            "url": "http://localhost:8000/api/products/1",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2026-12-18T13:34:11.771Z",
+            "modified": "2026-12-18T13:34:11.771Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "2a8a526d-5b4f-49d0-bc79-0f4d9ebeb9ad",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "POST Create Product",
+            "url": "http://localhost:8000/api/products",
+            "method": "POST",
+            "sortNum": 60000,
+            "created": "2026-12-18T13:36:09.890Z",
+            "modified": "2026-12-18T13:36:09.891Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "  \"name\": \"Tumbler Paramadina\",\r",
+                    "  \"category\": \"Aksesoris\",\r",
+                    "  \"price\": 95000,\r",
+                    "  \"stock\": 25\r",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "a6bd7cd2-2cc3-4335-9ff0-6b8cc2b1b411",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "PUT Update Product",
+            "url": "http://localhost:8000/api/products/14",
+            "method": "PUT",
+            "sortNum": 70000,
+            "created": "2026-12-18T13:44:33.217Z",
+            "modified": "2026-12-18T13:44:33.217Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "  \"name\": \"Tumbler Paramadina Edisi Khusus\",\r",
+                    "  \"category\": \"Aksesoris\",\r",
+                    "  \"price\": 105000,\r",
+                    "  \"stock\": 20\r",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "6670d4a7-655f-4909-83fa-71ee901f2f20",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "DELETE Product",
+            "url": "http://localhost:8000/api/products/14",
+            "method": "DELETE",
+            "sortNum": 80000,
+            "created": "2026-12-18T13:46:31.791Z",
+            "modified": "2026-12-18T13:46:31.791Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        }
+    ],
+    "ref": "hhtRuwp8Ua1QTnJUXc4iX7_0ryTbKHAB5yXpkiYqYv6IL80_26HB67lzjq_aowYKyBJGX9qq3BKqILlFPuaQkA"
+}
