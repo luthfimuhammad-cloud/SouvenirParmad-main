@@ -2,7 +2,7 @@
     "clientName": "Thunder Client",
     "collectionName": "Souvenir Paramadina API",
     "collectionId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
-    "dateExported": "2026-12-18T13:49:16.338Z",
+    "dateExported": "2026-12-22T03:34:31.201Z",
     "version": "1.4",
     "folders": [],
     "requests": [
@@ -16,7 +16,12 @@
             "sortNum": 30000,
             "created": "2026-12-18T13:23:43.395Z",
             "modified": "2026-12-18T13:23:43.395Z",
-            "headers": []
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
         },
         {
             "_id": "16b13526-c5f3-4e6b-a3d8-678612d53b22",
@@ -133,7 +138,43 @@
                     "value": "application/json"
                 }
             ]
+        },
+        {
+            "_id": "7a441267-8547-4963-9b99-02ff5751fc57",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "GET Not Found (404)",
+            "url": "http://localhost:8000/api/products/9999",
+            "method": "GET",
+            "sortNum": 100000,
+            "created": "2026-12-22T03:12:30.734Z",
+            "modified": "2026-12-22T03:12:30.735Z",
+            "headers": []
+        },
+        {
+            "_id": "9e78cfaa-242d-4223-a240-bded40fa1b3f",
+            "colId": "088ed7f3-7a49-44cc-949a-23ec0c2b407b",
+            "containerId": "",
+            "name": "POST Invalid (422)",
+            "url": "http://localhost:8000/api/products",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2026-12-22T03:14:08.240Z",
+            "modified": "2026-12-22T03:14:08.240Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\":\"\",\"price\":\"abc\"}"
+                ],
+                "form": []
+            }
         }
     ],
-    "ref": "hhtRuwp8Ua1QTnJUXc4iX7_0ryTbKHAB5yXpkiYqYv6IL80_26HB67lzjq_aowYKyBJGX9qq3BKqILlFPuaQkA"
+    "ref": "hhtRuwp8Ua1QTnJUXc4iX-DtSvY0w-QDr0t9OW5G489hYPMZGkyw05jcQXRwtjHVw7Gtr34HiVG76pYnz6wrHA"
 }
